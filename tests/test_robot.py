@@ -57,3 +57,14 @@ def test_robot_multiMovement02():
     
     assert robot.x == -1
     assert robot.y == -1
+    
+def test_direction():
+    robot = Robot()
+    
+    assert robot.direction == "NORTH"
+    
+def test_robot_turnsRight():
+    robot = Robot()
+    robot.turn_right()
+    
+    assert robot.direction == "EAST"
