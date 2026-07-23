@@ -15,17 +15,27 @@ class Robot:
     def direction(self):
         return self.__direction
     
-    def move_forward(self): ## arbitrary : forward is +y
-        self.__y += 1
+    def move_forward(self): ## refactored move forward according to direction
+        match self.__direction:
+            case "NORTH":
+                self.__y += 1
+            case "WEST":
+                self.__x -= 1
+            case "SOUTH":
+                self.__y -= 1
+            case "EAST":
+                self.__x += 1
     
-    def move_backward(self):
-        self.__y -= 1
-    
-    def move_left(self): ## arbitrary : left is -x
-        self.__x -= 1
-    
-    def move_right(self):
-        self.__x += 1
+    def move_backward(self): ##refactored move backward according to direction
+        match self.__direction:
+                    case "NORTH":
+                        self.__y -= 1
+                    case "WEST":
+                        self.__x += 1
+                    case "SOUTH":
+                        self.__y += 1
+                    case "EAST":
+                        self.__x -= 1
         
     def turn_right(self):
         match self.__direction:
@@ -42,9 +52,9 @@ class Robot:
             match self.__direction:
                 case "NORTH":
                     self.__direction = "WEST"
-                case "EAST":
+                case "WEST":
                     self.__direction = "SOUTH"
                 case "SOUTH":
                     self.__direction = "EAST"
-                case "WEST":
+                case "EAST":
                     self.__direction = "NORTH"
