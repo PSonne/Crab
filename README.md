@@ -26,15 +26,16 @@ The project drives the learning.
 - [x] Add x position
 - [x] Add y position
 - [ ] Add direction
-- [ ] Implement move_forward()
-- [ ] Implement turn_left()
-- [ ] Implement turn_right()
+- [X] Implement move_forward()
+- [X] Implement move_backward()
+- [X] Implement turn_left()
+- [X] Implement turn_right()
 
 ## Success Criteria
 
-- [ ] Robot can move
+- [X] Robot can move
 - [ ] Robot can rotate
-- [ ] Position updates correctly
+- [X] Position updates correctly
 
 ---
 

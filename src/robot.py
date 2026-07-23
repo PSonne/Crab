@@ -10,13 +10,13 @@ class Robot:
     def y(self):
         return self.__y
     
-    def move_forward(self):
+    def move_forward(self): ## arbitrary : forward is +y
         self.__y += 1
     
     def move_backward(self):
         self.__y -= 1
     
-    def move_left(self):
+    def move_left(self): ## arbitrary : left is -x
         self.__x -= 1
     
     def move_right(self):
@@ -26,8 +26,9 @@ robot01 = Robot()
 print(robot01.x)
 print(robot01.y)
 
-robot01.move_forward()
-robot01.move_forward()
+robot01.move_left()
+robot01.move_backward()
+robot01.move_backward()
 robot01.move_right()
 
 print(robot01.x)
