@@ -9,6 +9,18 @@ class Robot:
     @property ##defining a read only access for Y too
     def y(self):
         return self.__y
+    
+    def move_forward(self):
+        pass
+    
+    def move_backward(self):
+        pass
+    
+    def move_left(self):
+        pass
+    
+    def move_right(self):
+        pass
 
 robot01 = Robot()
 print(robot01.x)
