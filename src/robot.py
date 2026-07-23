@@ -26,15 +26,25 @@ class Robot:
     
     def move_right(self):
         self.__x += 1
-
-robot01 = Robot()
-print(robot01.x)
-print(robot01.y)
-
-robot01.move_left()
-robot01.move_backward()
-robot01.move_backward()
-robot01.move_right()
-
-print(robot01.x)
-print(robot01.y)
+        
+    def turn_right(self):
+        match self.__direction:
+            case "NORTH":
+                self.__direction = "EAST"
+            case "EAST":
+                self.__direction = "SOUTH"
+            case "SOUTH":
+                self.__direction = "WEST"
+            case "WEST":
+                self.__direction = "NORTH"
+                
+    def turn_left(self):
+            match self.__direction:
+                case "NORTH":
+                    self.__direction = "WEST"
+                case "EAST":
+                    self.__direction = "SOUTH"
+                case "SOUTH":
+                    self.__direction = "EAST"
+                case "WEST":
+                    self.__direction = "NORTH"
