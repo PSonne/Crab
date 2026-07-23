@@ -37,3 +37,23 @@ def test_robot_right():
     
     assert robot.x == 1
     assert robot.y == 0
+    
+def test_robot_multiMovement01():
+    robot = Robot()
+    
+    robot.move_forward()
+    robot.move_left()
+    
+    assert robot.x == -1
+    assert robot.y == 1
+    
+def test_robot_multiMovement02():
+    robot = Robot()
+    
+    robot.move_left()
+    robot.move_left()
+    robot.move_backward()
+    robot.move_right()
+    
+    assert robot.x == -1
+    assert robot.y == -1
