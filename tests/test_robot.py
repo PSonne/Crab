@@ -5,3 +5,35 @@ def test_robot_creation():
 
     assert robot.x == 0
     assert robot.y == 0
+    
+def test_robot_forward():
+    robot = Robot()
+    
+    robot.move_forward()
+    
+    assert robot.x == 0
+    assert robot.y == 1
+    
+def test_robot_backward():
+    robot = Robot()
+    
+    robot.move_backward()
+    
+    assert robot.x == 0
+    assert robot.y == -1
+    
+def test_robot_left():
+    robot = Robot()
+    
+    robot.move_left()
+    
+    assert robot.x == -1
+    assert robot.y == 0
+    
+def test_robot_right():
+    robot = Robot()
+    
+    robot.move_right()
+    
+    assert robot.x == 1
+    assert robot.y == 0
