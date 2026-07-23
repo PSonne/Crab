@@ -11,17 +11,24 @@ class Robot:
         return self.__y
     
     def move_forward(self):
-        pass
+        self.__y += 1
     
     def move_backward(self):
-        pass
+        self.__y -= 1
     
     def move_left(self):
-        pass
+        self.__x -= 1
     
     def move_right(self):
-        pass
+        self.__x += 1
 
 robot01 = Robot()
+print(robot01.x)
+print(robot01.y)
+
+robot01.move_forward()
+robot01.move_forward()
+robot01.move_right()
+
 print(robot01.x)
 print(robot01.y)

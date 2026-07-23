@@ -22,9 +22,9 @@ The project drives the learning.
 
 ## Deliverables
 
-- [ ] Create Robot class
-- [ ] Add x position
-- [ ] Add y position
+- [x] Create Robot class
+- [x] Add x position
+- [x] Add y position
 - [ ] Add direction
 - [ ] Implement move_forward()
 - [ ] Implement turn_left()
